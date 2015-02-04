@@ -18,3 +18,9 @@ Trackers: time message
 Push Message: PB Monitor error at {time}:  {message}
 
 Click on the ‘Basic info’ tab. Here you can see the Application ID and the Application Secret to put in the PBMonitor.config file, in the [Instapush] section.
+
+On your phone, tablet or whatever device, install the Instapush app.
+Log on with the same credentials as on https://instapush.im.
+Your configurations above should be visible.
+
+The Python program is now able to push notifications.
