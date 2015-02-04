@@ -1,0 +1,20 @@
+Log in on https://instapush.im
+
+Select the tab Apps and push “Add Application”
+Set application title to: ‘PBMonitor’
+On the ‘events’ tab click ‘Add events’
+Set ‘Event Title’ to: ‘Alarm’
+In the ‘Trackers’ field, type ‘status’ then return. Then type ‘time’ and return. Now two trackers are displayed.
+In the ‘Push Message’ field type: Alarm {status} at {time}
+
+Create another event whit the attributes:
+Event Title: PBMonShutDown
+Trackers: when time
+Push Message: PB Monitor stopping {when} at {time}
+
+Create yet another event whit the attributes:
+Event Title: PBMonError
+Trackers: time message
+Push Message: PB Monitor error at {time}:  {message}
+
+Click on the ‘Basic info’ tab. Here you can see the Application ID and the Application Secret to put in the PBMonitor.config file, in the [Instapush] section.
