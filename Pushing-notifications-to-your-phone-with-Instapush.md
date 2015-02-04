@@ -9,13 +9,13 @@ In the ‘Push Message’ field type: Alarm {status} at {time}
 
 Create another event whit the attributes:
 Event Title: PBMonShutDown
-Trackers: when time
-Push Message: PB Monitor stopping {when} at {time}
+Trackers: status time
+Push Message: PB Monitor stopping {status} at {time}
 
 Create yet another event whit the attributes:
 Event Title: PBMonError
-Trackers: time message
-Push Message: PB Monitor error at {time}:  {message}
+Trackers: status time
+Push Message: PB Monitor error at {time}:  {status}
 
 Click on the ‘Basic info’ tab. Here you can see the Application ID and the Application Secret to put in the PBMonitor.config file, in the [Instapush] section.
 
