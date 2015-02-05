@@ -1,5 +1,5 @@
 For mounting the photoresistors in a noninvasive way, a 3D printed insert was made for the Pellx control box enclusure.
-OpenSCAD and .stl files are in the Respostory.
+OpenSCAD and .stl files are in the Repository.
 It is still possible to see the LEDs on the control panel.
 
 
