@@ -17,6 +17,10 @@ Event Title: PBMonError
 Trackers: status time
 Push Message: PB Monitor error at {time}:  {status}
 
+The events should look like these:
+![](Images/InstapushEvents.jpg)
+
+
 Click on the ‘Basic info’ tab. Here you can see the Application ID and the Application Secret to put in the PBMonitor.config file, in the [Instapush] section.
 
 On your phone, tablet or whatever device, install the Instapush app.
