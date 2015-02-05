@@ -12,14 +12,28 @@ Logged in as the google user owning the spreadsheet, open https://code.google.co
 You may have to push the “Create Project” button if it is the first time you use the API console
 Select ‘APIs & auth’ then ‘Credentials’
 Push the ‘Create New Client ID’
+
+You will see this:
+![](Images/OAUTH2FirstCreateClientId.jpg)
+
 Select ‘Installed Application’ radio button
 Then ‘Configure content screen’
+
+Which will bring you to:
+![](Images/OAuth2ConsentScreen.jpg)
+
 Fill in ‘EMAIL ADDRESS’ with your e-mail address
 Fill in ‘PRODUCT NAME’ with ‘PBMonitor’
 Then push ‘save’
+
+Then back to this screen:
+![](Images/OAUTH2CreateClientId.jpg)
+
 Select ‘Installed application’ under APPLICATION TYPE and ‘Other’ under INSTALLED APPLICATION TYPE
 Then push ‘Create Client ID’
-You will then e redirected to the  “Client ID for native application” screen where the ‘Client ID’, the ‘Client secret’ and two ‘Redirect URIs’ are displayed.
+You will then e redirected to the  “Client ID for native application” screen where the ‘Client ID’, the ‘Client secret’ and two ‘Redirect URIs’ are displayed, see below:
+
+![](Images/OAuth2ClientID.jpg)
 
 Copy and paste the following into the PBMonitor.config in the [Google] section: The clientid, clientsecret and the redirecturi. For the redirecturi only one of the URI's are used, it should be the one starting with urn:
 
