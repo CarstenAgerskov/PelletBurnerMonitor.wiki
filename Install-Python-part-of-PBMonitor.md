@@ -1,7 +1,7 @@
 ### First install the Python libraries:
-pySerial-2.7
-Instapush
-google data api gData 2.0.18
+* pySerial-2.7
+* Instapush
+* google data api gData 2.0.18
 
 Since the Raspberry are dedicated to running the PBMonitor, I used system wide install by issuing the command ‘sudo python setup.py install’ in the unpacked root folder of each library.
 
