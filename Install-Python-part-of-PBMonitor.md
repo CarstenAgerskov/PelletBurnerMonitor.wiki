@@ -17,5 +17,5 @@ The PBMonitor.config must be changed according to the desctiption in [[Pushing n
 
 It is possible to run the PBMonitor manually by issuing the command ‘python PBMonitor.py’ in the PBMonitor folder.
 
-To make the PBMonitor start when the Raspberry boots, put the start command in /etc/rc.local. It is done by editing using 'sudo nano /etc/rc.local' then adding the following line just before the last line 'python /home/pi/PBMonitor/PBMonitor.py &'. The last line should be 'exit 0'.
+To make the PBMonitor start when the Raspberry boots, put the start command in /etc/rc.local. It is done by editing using 'sudo nano /etc/rc.local' then adding the following line just before the last line 'cd /home/pi/PBMonitor; python PBMonitor.py &'. The last line should be 'exit 0'.
 
