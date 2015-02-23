@@ -7,9 +7,9 @@ A better explanation is on the way here.
 The thresholds are set in the code as 'define' values, in the file PBMonitor.ino file.
 A few commands are available to find the right threshold. The commands can be sent to the Arduino over the USB serial line, for instance using the Monitor in the Arduino IDE. The commands are:
 
-* setStandByThreshold <value>
-* setLowPowerThreshold <value>
-* setHighPowerThreshold <value>
+* setStandByThreshold \<value\>
+* setLowPowerThreshold \<value\>
+* setHighPowerThreshold \<value\>
 * status
 
 The status command lists the analog values read from the three photo-resistor sensors. When the Pellx Pellet Burner is in standby the Stand By LED is on, the other LEDs are off. In this state the status command vill give a good indication of the threshold, it should be between value read from the Stand By sensor, and the other sensors.
